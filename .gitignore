@@ -1,0 +1,20 @@
+# 仮想環境（各自で構築。requirements.txt から復元）
+.venv/
+.venv-ov/
+
+# OpenVINO変換モデル・キャッシュ（大容量。各自 optimum-cli でエクスポート）
+ov_models/
+
+# Python キャッシュ
+__pycache__/
+*.pyc
+
+# ログ・検証の一時ファイル
+*.log
+_poc_*
+_verify_*
+
+# 文字起こし出力（生成物）。入力の test_meeting.wav は含める
+*.speakers.txt
+*.srt
+test_meeting.txt
